@@ -1,0 +1,35 @@
+/* 색·글꼴·크기·간격 변수. 디자인을 바꿀 때는 이 파일부터 본다. */
+/* 디자인 토큰
+   - 바탕은 차가운 회색 종이, 글자는 남색 잉크, 강조는 잼박스 지도 마커의 노랑 한 가지.
+   - 노랑은 글자색으로 쓰지 않는다(대비 부족). 마커·선·채움에만 쓴다. */
+:root {
+  --paper: #f5f6f8;
+  --surface: #ffffff;
+  --ink: #17212f;
+  --ink-2: #4a5465;
+  --ink-3: #6b7484;
+  --line: #dce0e6;
+  --line-soft: #e8ebef;
+  --pin: #ffc21a;
+  --pin-edge: #e3a008;
+  --pin-soft: #fff3cc;
+  --link: #1f4fd1;
+
+  --font: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --mono: 'JetBrains Mono Variable', ui-monospace, Consolas, monospace;
+
+  /* 글자 크기 단계(약 1.25배씩) */
+  --t-xs: 0.8125rem;  /* 13 */
+  --t-sm: 0.9375rem;  /* 15 */
+  --t-md: 1.0625rem;  /* 17 본문 */
+  --t-lg: 1.3125rem;  /* 21 */
+  --t-xl: 1.6875rem;  /* 27 */
+  --t-2xl: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem);   /* 섹션 제목 */
+  --t-3xl: clamp(2.375rem, 1.3rem + 4.2vw, 4.5rem);  /* 첫 화면 제목 */
+
+  --wrap: 1160px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --header-h: 60px;
+  --radius-s: 8px;
+  --radius-m: 14px;
+}

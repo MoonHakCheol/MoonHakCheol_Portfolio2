@@ -1,0 +1,153 @@
+.hero {
+  padding-top: clamp(48px, 8vw, 96px);
+  overflow: hidden;
+}
+
+/* 맨 위 소개: 왼쪽은 이름·직무·한 줄 소개, 오른쪽은 학력·연락처 표. */
+.hero-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 96px);
+  align-items: start;
+}
+
+/* 이름이 이 페이지에서 가장 큰 글자. */
+.hero-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  font-size: var(--t-3xl);
+  font-weight: 850;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+.hero-name-en {
+  font-size: var(--t-lg);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink-3);
+}
+.hero-role {
+  margin-top: 14px;
+  font-size: var(--t-xl);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+.hero-tagline {
+  margin-top: clamp(24px, 3vw, 36px);
+  padding-left: 16px;
+  border-left: 3px solid var(--pin-edge);
+  font-size: var(--t-lg);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.5;
+}
+.hero-lead {
+  max-width: 36rem;
+  margin-top: 14px;
+  color: var(--ink-2);
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  margin-top: 28px;
+}
+
+.hero-info {
+  border-top: 1.5px solid var(--ink);
+}
+.hero-info > div {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.hero-info dt {
+  color: var(--ink-3);
+  font-size: var(--t-sm);
+}
+.hero-info dd {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.hero-info a {
+  color: var(--ink);
+  text-decoration-color: var(--pin-edge);
+  text-decoration-thickness: 2px;
+}
+.hero-info a:hover {
+  color: var(--link);
+}
+
+/* 제품 무대 — 웹 창은 아래쪽이 화면 밖으로 이어지듯 잘리고, 앱 화면이 오른쪽에 겹친다. */
+.hero-stage {
+  position: relative;
+  margin-top: clamp(48px, 7vw, 88px);
+  padding-right: clamp(40px, 12vw, 150px);
+}
+.browser {
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: var(--radius-m) var(--radius-m) 0 0;
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: 0 -1px 0 var(--line-soft), 0 30px 60px -30px rgb(23 33 47 / 0.25);
+}
+.browser-bar {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.browser-url {
+  padding: 3px 14px;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-3);
+  font-size: var(--t-xs);
+}
+.browser-shot {
+  width: 100%;
+  aspect-ratio: 1440 / 860;
+  object-fit: cover;
+  object-position: top;
+}
+.phone {
+  position: absolute;
+  right: 0;
+  bottom: clamp(20px, 4vw, 48px);
+  width: clamp(130px, 22vw, 260px);
+  padding: 8px;
+  border-radius: 34px;
+  background: var(--ink);
+  box-shadow: 0 30px 50px -20px rgb(23 33 47 / 0.45);
+}
+.phone img {
+  width: 100%;
+  border-radius: 26px;
+}
+.hero-stage figcaption {
+  margin-bottom: 12px;
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+
+@media (max-width: 860px) {
+  .hero-intro {
+    grid-template-columns: 1fr;
+  }
+  /* 좁은 화면에서는 휴대폰 화면이 설명 글을 가리지 않게 오른쪽을 비운다. */
+  .hero-stage figcaption {
+    padding-right: calc(clamp(130px, 22vw, 260px) + 16px);
+  }
+}
+@media (max-width: 420px) {
+  .hero-info > div {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 10px;
+  }
+}

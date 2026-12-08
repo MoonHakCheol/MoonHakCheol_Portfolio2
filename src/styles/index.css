@@ -1,0 +1,6 @@
+/* 전역 스타일 진입점 — main.tsx에서 한 번만 불러온다. */
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+@import '@fontsource-variable/jetbrains-mono/wght.css';
+@import './tokens.css';
+@import './base.css';
+@import './utilities.css';

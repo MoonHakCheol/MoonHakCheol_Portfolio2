@@ -1,0 +1,146 @@
+.trace {
+  display: grid;
+  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+
+.trace-side {
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+  display: grid;
+  gap: 24px;
+}
+.trace-tab-title {
+  display: block;
+  font-size: var(--t-lg);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.trace-tab-summary {
+  display: block;
+  margin-top: 4px;
+  font-size: var(--t-sm);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.trace-shot {
+  box-shadow: 0 20px 40px -24px rgb(23 33 47 / 0.3);
+}
+.trace-panel:focus-visible {
+  outline-offset: 8px;
+}
+
+/* 경로: 마커와 마커를 잇는 노란 선. 각 단계가 다음 마커까지의 선 한 토막을 가진다(마지막 마커에서 끝남). */
+.route {
+  --route-gap: clamp(28px, 4vw, 44px);
+  display: grid;
+  gap: var(--route-gap);
+}
+.stop:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 13.5px;
+  top: 15px;
+  height: calc(100% + var(--route-gap));
+  width: 3px;
+  background: var(--pin);
+  transform-origin: top;
+}
+
+.stop {
+  position: relative;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 22px;
+}
+.stop .pin {
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 0 5px var(--paper);
+}
+.stop-body h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  font-size: var(--t-xl);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.stop-tech {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink-3);
+}
+.stop-body p {
+  max-width: 40rem;
+  margin-top: 10px;
+  color: var(--ink-2);
+}
+.stop-file {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: var(--t-xs);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* 한 번의 움직임: 섹션이 처음 보이거나 기능을 바꾸면 마커가 차례로 찍히고, 그 사이 선이 위에서 아래로 이어진다.
+   움직임 줄이기 설정이면 base.css가 시간을 0으로 만들어 바로 끝 상태가 된다. */
+.stop:not(:last-child)::after {
+  transform: scaleY(0);
+}
+.route .pin {
+  opacity: 0;
+  transform: scale(0.4);
+}
+.route.is-drawn .pin {
+  animation: pin-drop 0.32s cubic-bezier(0.3, 1.5, 0.5, 1) forwards;
+  animation-delay: calc(var(--i) * 0.3s);
+}
+.route.is-drawn .stop::after {
+  animation: route-draw 0.3s linear forwards;
+  animation-delay: calc(var(--i) * 0.3s + 0.12s);
+}
+@keyframes route-draw {
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes pin-drop {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media print {
+  .stop::after,
+  .route .pin {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .trace {
+    grid-template-columns: 1fr;
+  }
+  .trace-side {
+    position: static;
+  }
+  .trace-tab-summary {
+    display: none;
+  }
+  .trace-tab-title {
+    font-size: var(--t-md);
+  }
+}

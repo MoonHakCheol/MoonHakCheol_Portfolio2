@@ -1,0 +1,136 @@
+/* 프로젝트 요약 정보(기간·팀·맡은 일·상태)를 제목 아래 한 줄로. */
+.project-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: clamp(40px, 5vw, 56px);
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+.project-facts > div {
+  padding: 14px 16px 12px 0;
+}
+.project-facts > div + div {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+.project-facts dt {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.project-facts dd {
+  margin-top: 2px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 640px) {
+  .project-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .project-facts > div:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .project-facts > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(40px, 7vw, 104px);
+}
+.project-story > p {
+  max-width: 38rem;
+  color: var(--ink-2);
+}
+.project-story > p + p {
+  margin-top: 16px;
+}
+
+.project-sub {
+  margin-bottom: 14px;
+  font-size: var(--t-sm);
+  font-weight: 700;
+  color: var(--ink-3);
+}
+.project-story .project-sub {
+  margin-top: 44px;
+}
+
+.team li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  gap: 16px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+}
+.team li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.team li.is-me {
+  background: var(--pin-soft);
+  border-top-color: var(--pin-edge);
+}
+.team-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+.team-me {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.team-part {
+  color: var(--ink-2);
+}
+
+.ledger > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.ledger > div:first-child {
+  border-top: 1.5px solid var(--ink);
+}
+.ledger dt {
+  font-weight: 650;
+}
+.ledger dt span {
+  display: block;
+  font-size: var(--t-xs);
+  font-weight: 400;
+  color: var(--ink-3);
+}
+.ledger dd {
+  font-size: var(--t-xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.ledger-source {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+
+@media (max-width: 860px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .team li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

@@ -1,0 +1,13 @@
+.site-footer {
+  background: var(--ink);
+  border-top: 1px solid #2a3647;
+  color: #8f9bb0;
+  font-size: var(--t-xs);
+}
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-block: 22px;
+}

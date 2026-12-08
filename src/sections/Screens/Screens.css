@@ -1,0 +1,63 @@
+.screens-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: start;
+  margin-top: 28px;
+}
+.screens-panel:focus-visible {
+  outline-offset: 8px;
+}
+
+/* 세로로 긴 화면(홈·뽑기)도 같은 높이로 보이게 위쪽 기준으로 자른다. 전체는 크게 보기에서 본다. */
+.screens-web img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+
+.screens-shots.is-phones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+.zoom.screens-phone {
+  border: 6px solid var(--ink);
+  border-radius: 26px;
+}
+
+.screens-text h3 {
+  font-size: var(--t-xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.screens-summary {
+  margin-top: 4px;
+  color: var(--ink-3);
+}
+.screens-text ul {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.screens-text li {
+  position: relative;
+  padding: 14px 0 14px 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-2);
+}
+.screens-text li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 1.35em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pin-edge);
+}
+
+@media (max-width: 860px) {
+  .screens-panel {
+    grid-template-columns: 1fr;
+  }
+}

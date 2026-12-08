@@ -1,0 +1,88 @@
+.diagram-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+  margin-top: 28px;
+}
+.diagram-panel:focus-visible {
+  outline-offset: 8px;
+}
+.diagram-panel > p {
+  padding-top: 14px;
+  border-top: 1.5px solid var(--ink);
+  color: var(--ink-2);
+}
+
+.design-sub {
+  margin: clamp(64px, 8vw, 96px) 0 24px;
+  font-size: var(--t-xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.decisions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
+}
+.decisions li {
+  padding-top: 16px;
+  border-top: 1.5px solid var(--ink);
+}
+.decisions h4 {
+  font-size: var(--t-lg);
+  font-weight: 750;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+.decisions p {
+  margin-top: 10px;
+  color: var(--ink-2);
+  font-size: var(--t-sm);
+  line-height: 1.75;
+}
+
+.snippets {
+  display: grid;
+  gap: 40px;
+}
+.snippet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(20px, 3vw, 40px);
+  align-items: start;
+}
+.snippet-text h4 {
+  font-size: var(--t-lg);
+  font-weight: 750;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+.snippet-text p {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: var(--t-sm);
+  line-height: 1.75;
+}
+.snippet-file {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--ink-3);
+  font-size: var(--t-xs);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 960px) {
+  .decisions {
+    grid-template-columns: 1fr;
+  }
+  .snippet {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 860px) {
+  .diagram-panel {
+    grid-template-columns: 1fr;
+  }
+}

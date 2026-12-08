@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+# 로컬 Claude Code 설정·스킬(용량이 크고 개인 환경용)
+.claude
+skills-lock.json

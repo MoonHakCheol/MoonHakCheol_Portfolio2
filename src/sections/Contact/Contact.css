@@ -1,0 +1,71 @@
+/* 페이지에서 유일하게 어두운 구역. 연락처는 크게 강조하지 않고 항목별 목록으로 정리한다. */
+.contact {
+  padding-block: clamp(72px, 9vw, 112px);
+  background: var(--ink);
+  color: #fff;
+}
+.contact-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+.contact h2 {
+  font-size: var(--t-2xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.contact-lead {
+  max-width: 30rem;
+  margin-top: 14px;
+  color: #c3cbd7;
+  text-wrap: pretty;
+}
+
+.contact-list {
+  border-top: 1.5px solid #fff;
+}
+.contact-list > div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #334055;
+}
+.contact-list dt {
+  color: #aab4c3;
+  font-size: var(--t-sm);
+}
+.contact-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: #4a5870;
+  text-underline-offset: 4px;
+}
+.contact-list a:hover {
+  text-decoration-color: var(--pin);
+}
+.contact-list svg {
+  flex: none;
+  color: #aab4c3;
+}
+.contact :focus-visible {
+  outline-color: var(--pin);
+}
+
+@media (max-width: 860px) {
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 420px) {
+  .contact-list > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

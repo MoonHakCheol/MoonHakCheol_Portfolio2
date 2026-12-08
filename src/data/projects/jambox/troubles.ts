@@ -1,5 +1,5 @@
 // 문제 해결 섹션: 증상 → 원인 → 해결 순서의 기록.
-import type { Trouble } from './types'
+import type { Trouble } from '@/data/types'
 
 export const troubles: Trouble[] = [
   {

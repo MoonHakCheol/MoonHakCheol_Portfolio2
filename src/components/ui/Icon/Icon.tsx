@@ -9,6 +9,7 @@ const paths = {
   menu: 'M4 7h16M4 12h16M4 17h16',
   check: 'M5 12.5l4.5 4.5L19 7.5',
   plus: 'M12 5v14M5 12h14',
+  down: 'M12 5v14M6 13l6 6 6-6',
 }
 
 export type IconName = keyof typeof paths

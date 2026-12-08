@@ -1,4 +1,4 @@
-/* 프로젝트 요약 정보(기간·팀·맡은 일·상태)를 제목 아래 한 줄로. */
+/* 프로젝트 개요(잼박스·WatchMan·CarScope 공통). 요약 정보(기간·팀·담당 업무 등)를 제목 아래 한 줄로. */
 .project-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -133,4 +133,37 @@
     grid-template-columns: 1fr;
     gap: 2px;
   }
+}
+
+/* 저장소 링크: 소개 글 바로 아래 한 줄. */
+.project-story > .project-repo {
+  margin-top: 20px;
+}
+.project-repo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--t-sm);
+  font-weight: 650;
+  color: var(--link);
+  text-underline-offset: 4px;
+}
+
+/* 담당한 작업: 제목 한 줄 + 설명. 잼박스의 작업량 표와 같은 선 구성을 쓴다. */
+.worklist {
+  border-top: 1.5px solid var(--ink);
+}
+.worklist li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.worklist strong {
+  display: block;
+  font-weight: 700;
+}
+.worklist span {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
 }

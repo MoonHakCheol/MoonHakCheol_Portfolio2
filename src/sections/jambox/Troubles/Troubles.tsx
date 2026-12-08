@@ -1,4 +1,4 @@
-import { troubles } from '@/data/troubles'
+import { troubles } from '@/data/projects/jambox/troubles'
 import { Section } from '@/components/ui/Section'
 import { Icon } from '@/components/ui/Icon'
 import './Troubles.css'
@@ -14,9 +14,8 @@ export function Troubles() {
   return (
     <Section
       id="troubles"
-      title="문제 해결 사례"
+      title="잼박스 문제 해결 사례"
       intro="개발과 운영 과정에서 실제로 겪은 장애와 버그입니다. 증상, 원인, 해결 순서로 기록하고, 재발을 막기 위해 해결 방법을 문서와 스크립트에 반영했습니다."
-      tone="surface"
     >
       <div className="troubles">
         {troubles.map((t, i) => (

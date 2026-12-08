@@ -28,7 +28,7 @@ export function Hero() {
         </a>
       ),
     },
-    { term: '대표 프로젝트', value: profile.mainProject },
+    { term: '프로젝트', value: profile.projects },
   ]
 
   return (
@@ -71,9 +71,9 @@ export function Hero() {
           </dl>
         </div>
 
-        {/* 대표 프로젝트: 실제 운영 중인 잼박스 화면. 웹 창 위에 같은 서비스의 앱 화면을 겹쳐 둔다. */}
+        {/* 최근 프로젝트: 실제 운영 중인 잼박스 화면. 웹 창 위에 같은 서비스의 앱 화면을 겹쳐 둔다. */}
         <figure className="hero-stage">
-          <figcaption>대표 프로젝트 잼박스: 운영 중인 웹과 안드로이드 앱 화면</figcaption>
+          <figcaption>최근 프로젝트 잼박스: 운영 중인 웹과 안드로이드 앱 화면</figcaption>
           <div className="browser">
             <div className="browser-bar" aria-hidden="true">
               <span className="browser-url">{siteHost}</span>

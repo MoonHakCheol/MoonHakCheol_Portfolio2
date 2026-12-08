@@ -1,0 +1,86 @@
+/* 프로젝트 목록: 학기 · 이름과 한 줄 소개 · 역할과 기술을 한 줄에 맞춰 세 프로젝트를 같은 비중으로 보여 준다. */
+.plist {
+  border-top: 1.5px solid var(--ink);
+}
+.plist-item {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr) minmax(0, 17rem);
+  gap: 12px clamp(24px, 4vw, 48px);
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+.plist-period {
+  padding-top: 6px;
+  font-size: var(--t-sm);
+  font-weight: 700;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.plist-main h3 {
+  font-size: var(--t-xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.plist-main h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+  transition: text-decoration-color 0.15s ease;
+}
+.plist-main h3 a:hover {
+  text-decoration-color: var(--pin);
+}
+.plist-main h3 svg {
+  color: var(--ink-3);
+}
+.plist-main p {
+  max-width: 36rem;
+  margin-top: 6px;
+  color: var(--ink-2);
+}
+.plist-meta > div + div {
+  margin-top: 12px;
+}
+.plist-meta dt {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+.plist-meta dd {
+  margin-top: 2px;
+  font-size: var(--t-sm);
+  font-weight: 650;
+}
+.plist-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+.plist-stack li {
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: var(--t-xs);
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .plist-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .plist-period {
+    padding-top: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .plist-main h3 a {
+    transition: none;
+  }
+}

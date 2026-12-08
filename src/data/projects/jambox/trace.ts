@@ -1,8 +1,8 @@
 // 기능 흐름 섹션: 대표 기능 세 가지가 화면에서 DB까지 거치는 실제 경로. 파일·숫자는 잼박스 코드 그대로다.
-import type { TraceFeature } from './types'
-import webPoll from '../assets/screens/web-poll.jpg'
-import webStamps from '../assets/screens/web-stamps.jpg'
-import webJournalMap from '../assets/screens/web-journal-map.jpg'
+import type { TraceFeature } from '@/data/types'
+import webPoll from '@/assets/jambox/screens/web-poll.jpg'
+import webStamps from '@/assets/jambox/screens/web-stamps.jpg'
+import webJournalMap from '@/assets/jambox/screens/web-journal-map.jpg'
 
 export const traceIntro =
   '하나의 기능을 맡으면 화면, 공용 규칙, API, 데이터 계층까지 직접 구현했습니다. 아래는 대표 기능 세 가지의 실제 처리 경로이며, 번호 순서는 요청 하나가 처리되는 순서입니다.'

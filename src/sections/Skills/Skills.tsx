@@ -7,8 +7,7 @@ export function Skills() {
     <Section
       id="skills"
       title="기술"
-      intro="잼박스 개발에 실제로 사용한 기술만 기재했습니다. 오른쪽 열에는 각 기술의 적용 사례를 정리했습니다."
-      tone="surface"
+      intro="세 프로젝트에서 실제로 사용한 기술만 기재했습니다. 오른쪽 열에는 각 기술을 적용한 프로젝트와 내용을 정리했습니다."
     >
       <div className="skills" role="table" aria-label="분야별 기술">
         <div className="skills-row skills-head" role="row">

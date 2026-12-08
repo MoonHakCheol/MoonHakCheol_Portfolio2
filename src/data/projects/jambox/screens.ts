@@ -1,12 +1,12 @@
 // 화면 섹션: 그 밖의 주요 화면과 설명.
-import type { Screen } from './types'
-import webHome from '../assets/screens/web-home.jpg'
-import webRecommend from '../assets/screens/web-recommend.jpg'
-import webPick from '../assets/screens/web-pick.jpg'
-import webFestivalMap from '../assets/screens/web-festival-map.jpg'
-import mobileHome from '../assets/screens/mobile-home.jpg'
-import mobilePick from '../assets/screens/mobile-pick.jpg'
-import mobilePoll from '../assets/screens/mobile-poll.jpg'
+import type { Screen } from '@/data/types'
+import webHome from '@/assets/jambox/screens/web-home.jpg'
+import webRecommend from '@/assets/jambox/screens/web-recommend.jpg'
+import webPick from '@/assets/jambox/screens/web-pick.jpg'
+import webFestivalMap from '@/assets/jambox/screens/web-festival-map.jpg'
+import mobileHome from '@/assets/jambox/screens/mobile-home.jpg'
+import mobilePick from '@/assets/jambox/screens/mobile-pick.jpg'
+import mobilePoll from '@/assets/jambox/screens/mobile-poll.jpg'
 
 export const screens: Screen[] = [
   {

@@ -1,5 +1,5 @@
 import { useId, useState, type CSSProperties } from 'react'
-import { traceFeatures, traceIntro } from '@/data/trace'
+import { traceFeatures, traceIntro } from '@/data/projects/jambox/trace'
 import { Section } from '@/components/ui/Section'
 import { TabPanel, Tabs } from '@/components/ui/Tabs'
 import { Zoom } from '@/components/ui/Zoom'
@@ -16,7 +16,7 @@ export function Trace() {
   const feature = traceFeatures.find((f) => f.id === activeId) ?? traceFeatures[0]
 
   return (
-    <Section id="trace" title="기능별 처리 경로: 화면에서 DB까지" intro={traceIntro}>
+    <Section id="trace" title="잼박스 기능별 처리 경로" intro={traceIntro} tone="surface">
       <div className="trace">
         <div className="trace-side">
           <Tabs

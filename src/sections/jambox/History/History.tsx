@@ -1,4 +1,4 @@
-import { collaboration, nextSteps, releases } from '@/data/history'
+import { collaboration, nextSteps, releases } from '@/data/projects/jambox/history'
 import { links } from '@/data/profile'
 import { Section } from '@/components/ui/Section'
 import { Icon } from '@/components/ui/Icon'
@@ -8,7 +8,8 @@ export function History() {
   return (
     <Section
       id="history"
-      title="개발 이력"
+      title="잼박스 개발 이력"
+      tone="surface"
       intro="2026년 9월 설계 문서 작성을 시작으로 마일스톤마다 새 버전을 배포했습니다. 모든 릴리스는 GitHub에 태그와 함께 기록되어 있습니다."
     >
       <div className="history">

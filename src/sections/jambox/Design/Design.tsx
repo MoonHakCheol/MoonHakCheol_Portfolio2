@@ -1,5 +1,5 @@
 import { useId, useState } from 'react'
-import { decisions, diagrams, snippets } from '@/data/design'
+import { decisions, diagrams, snippets } from '@/data/projects/jambox/design'
 import { Section } from '@/components/ui/Section'
 import { TabPanel, Tabs } from '@/components/ui/Tabs'
 import { Zoom } from '@/components/ui/Zoom'
@@ -15,7 +15,8 @@ export function Design() {
   return (
     <Section
       id="design"
-      title="설계"
+      title="잼박스 설계"
+      tone="surface"
       intro="설계 그림과 문서로 구조를 먼저 확정한 뒤 구현했습니다. 아래 그림은 직접 작성한 설계 문서에서 발췌했습니다."
     >
       <Tabs

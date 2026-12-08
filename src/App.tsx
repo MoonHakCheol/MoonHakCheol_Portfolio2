@@ -1,16 +1,19 @@
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
+import { jambox, watchman, carscope } from '@/data/projects'
 import { Hero } from '@/sections/Hero'
-import { Project } from '@/sections/Project'
-import { Trace } from '@/sections/Trace'
-import { Screens } from '@/sections/Screens'
-import { Design } from '@/sections/Design'
-import { Troubles } from '@/sections/Troubles'
-import { History } from '@/sections/History'
+import { Projects } from '@/sections/Projects'
+import { ProjectOverview } from '@/sections/ProjectOverview'
+import { Trace } from '@/sections/jambox/Trace'
+import { Screens } from '@/sections/jambox/Screens'
+import { Design } from '@/sections/jambox/Design'
+import { Troubles } from '@/sections/jambox/Troubles'
+import { History } from '@/sections/jambox/History'
 import { Skills } from '@/sections/Skills'
 import { Contact } from '@/sections/Contact'
 
-// 섹션 순서: 누구인지 → 무엇을 만들었는지 → 어떻게 만들었는지(기능 흐름·설계) → 어떻게 일했는지 → 연락처.
+// 섹션 순서: 누구인지 → 프로젝트 목록 → 프로젝트별 상세(최신순) → 기술 → 연락처.
+// 잼박스는 개요 아래에 기능 흐름·화면·설계·문제 해결·개발 이력이 이어진다.
 export function App() {
   return (
     <>
@@ -20,12 +23,18 @@ export function App() {
       <Header />
       <main id="main">
         <Hero />
-        <Project />
+        <Projects />
+
+        <ProjectOverview project={jambox} />
         <Trace />
         <Screens />
         <Design />
         <Troubles />
         <History />
+
+        <ProjectOverview project={watchman} />
+        <ProjectOverview project={carscope} tone="surface" />
+
         <Skills />
         <Contact />
       </main>

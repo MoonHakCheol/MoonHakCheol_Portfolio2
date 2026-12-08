@@ -1,9 +1,15 @@
-// 프로젝트 개요 섹션. 숫자는 잼박스 저장소(git 기록·GitHub PR·릴리스)와 코드에서 확인한 실제 값이다(2026-12-08 기준).
+// 잼박스 개요. 숫자는 잼박스 저장소(git 기록·GitHub PR·릴리스)와 코드에서 확인한 실제 값이다(2026-12-08 기준).
+import type { ProjectOverview } from '@/data/types'
 
-export const project = {
-  title: '잼박스는 사용자 위치를 기준으로 놀거리와 축제를 추천하는 서비스입니다',
+export const jambox: ProjectOverview = {
+  id: 'jambox',
+  name: '잼박스',
+  period: '2026년 2학기',
+  role: '조장 · 웹 · API · DB · AWS',
+  stack: ['C#', '.NET 10', 'Blazor', '.NET MAUI', 'PostgreSQL', 'AWS'],
+  intro: '사용자 위치를 기준으로 주변 놀거리와 전국 축제를 추천하는 위치 기반 오락·레저 서비스입니다.',
   facts: [
-    { term: '기간', value: '2026.09 – 현재' },
+    { term: '기간', value: '2026년 2학기 – 현재' },
     { term: '팀', value: '3명, 조장' },
     { term: '담당 업무', value: '웹 · API · DB · AWS' },
     { term: '상태', value: 'v0.16.0 운영 중' },

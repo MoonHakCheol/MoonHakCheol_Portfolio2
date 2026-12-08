@@ -1,5 +1,5 @@
 import { useId, useState } from 'react'
-import { screens } from '@/data/screens'
+import { screens } from '@/data/projects/jambox/screens'
 import { Section } from '@/components/ui/Section'
 import { TabPanel, Tabs } from '@/components/ui/Tabs'
 import { Zoom } from '@/components/ui/Zoom'
@@ -14,9 +14,8 @@ export function Screens() {
   return (
     <Section
       id="screens"
-      title="주요 화면"
+      title="잼박스 주요 화면"
       intro="잼박스의 기타 주요 화면입니다. 이미지를 선택하면 원본 크기로 확인할 수 있습니다."
-      tone="surface"
     >
       <Tabs
         baseId={baseId}

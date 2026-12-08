@@ -1,9 +1,9 @@
 // 설계 섹션: 설계 그림, 설계 결정, 코드 발췌.
-import type { Diagram } from './types'
-import architecture from '../assets/diagrams/architecture.jpg'
-import erd from '../assets/diagrams/erd.jpg'
-import requestFlow from '../assets/diagrams/request-flow.jpg'
-import structure from '../assets/diagrams/structure.jpg'
+import type { Diagram } from '@/data/types'
+import architecture from '@/assets/jambox/diagrams/architecture.jpg'
+import erd from '@/assets/jambox/diagrams/erd.jpg'
+import requestFlow from '@/assets/jambox/diagrams/request-flow.jpg'
+import structure from '@/assets/jambox/diagrams/structure.jpg'
 
 export const diagrams: Diagram[] = [
   {
